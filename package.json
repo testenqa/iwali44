@@ -1,0 +1,37 @@
+{
+  "name": "base44-shop-clone",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Complete clone of Base44 shop management application",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "vite"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.8.0",
+    "lucide-react": "^0.263.1",
+    "framer-motion": "^10.12.0",
+    "date-fns": "^2.29.3",
+    "jspdf": "^2.5.1",
+    "html2canvas": "^1.4.1",
+    "clsx": "^1.2.1",
+    "tailwind-merge": "^1.10.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.0.28",
+    "@types/react-dom": "^18.0.11",
+    "@vitejs/plugin-react": "^3.1.0",
+    "autoprefixer": "^10.4.14",
+    "postcss": "^8.4.21",
+    "tailwindcss": "^3.2.7",
+    "vite": "^4.1.0"
+  },
+  "keywords": ["shop", "management", "inventory", "pos", "react", "vite"],
+  "author": "",
+  "license": "MIT"
+}
